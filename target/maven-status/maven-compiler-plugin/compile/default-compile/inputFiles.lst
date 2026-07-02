@@ -1,0 +1,9 @@
+C:\workspace\spring-permission-guard\src\main\java\io\github\itsis\permissionguard\annotation\RequiresPermission.java
+C:\workspace\spring-permission-guard\src\main\java\io\github\itsis\permissionguard\annotation\ResourceAccess.java
+C:\workspace\spring-permission-guard\src\main\java\io\github\itsis\permissionguard\aspect\PermissionGuardAspect.java
+C:\workspace\spring-permission-guard\src\main\java\io\github\itsis\permissionguard\config\NoOpPermissionSource.java
+C:\workspace\spring-permission-guard\src\main\java\io\github\itsis\permissionguard\config\PermissionGuardAutoConfiguration.java
+C:\workspace\spring-permission-guard\src\main\java\io\github\itsis\permissionguard\exception\PermissionDeniedException.java
+C:\workspace\spring-permission-guard\src\main\java\io\github\itsis\permissionguard\model\ResourceAction.java
+C:\workspace\spring-permission-guard\src\main\java\io\github\itsis\permissionguard\spi\PermissionSource.java
+C:\workspace\spring-permission-guard\src\main\java\io\github\itsis\permissionguard\spi\ResourceAuthorizationHandler.java

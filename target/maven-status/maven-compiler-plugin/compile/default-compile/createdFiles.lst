@@ -1,0 +1,9 @@
+io\github\itsis\permissionguard\aspect\PermissionGuardAspect.class
+io\github\itsis\permissionguard\spi\ResourceAuthorizationHandler.class
+io\github\itsis\permissionguard\exception\PermissionDeniedException.class
+io\github\itsis\permissionguard\config\NoOpPermissionSource.class
+io\github\itsis\permissionguard\model\ResourceAction.class
+io\github\itsis\permissionguard\annotation\ResourceAccess.class
+io\github\itsis\permissionguard\config\PermissionGuardAutoConfiguration.class
+io\github\itsis\permissionguard\annotation\RequiresPermission.class
+io\github\itsis\permissionguard\spi\PermissionSource.class
